@@ -14,6 +14,8 @@ describe("sidebarStylesPerTopic", () => {
   });
 
   test("each experiment differs from the others", () => {
-    expect(new Set(Object.values(sidebarStylesPerTopic)).size).toBe(topics.length);
+    expect(new Set(Object.values(sidebarStylesPerTopic)).size).toBe(
+      topics.length
+    );
   });
 });
