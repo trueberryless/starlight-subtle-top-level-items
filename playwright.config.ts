@@ -17,7 +17,7 @@ export default defineConfig({
   testDir: "tests/e2e",
   use: { baseURL, screenshot: "only-on-failure", trace: "on-first-retry" },
   webServer: {
-    command: `pnpm preview --host 127.0.0.1 --port ${PORT}`,
+    command: `astro preview --host 127.0.0.1 --port ${PORT}`,
     reuseExistingServer: false,
     timeout: 120_000,
     url: baseURL,
