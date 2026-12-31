@@ -34,6 +34,9 @@ for (const topic of topics) {
     expect(
       styles.filter((style) => style.includes("ul.top-level > li"))
     ).toHaveLength(1);
+    await expect(
+      page.locator("ul.top-level > li > a:not([aria-current])").first()
+    ).toHaveCSS("font-weight", "400");
   });
 }
 
