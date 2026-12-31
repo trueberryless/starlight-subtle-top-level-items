@@ -12,12 +12,12 @@ sl-sidebar-state-persist ul.top-level > li:has(details) {
 	margin-block: 0.5rem !important;
 }
 sl-sidebar-state-persist ul.top-level > li > a {
-	font-size: var(--sl-text-md) !important;
+	font-size: var(--sl-text-base) !important;
 }
 sl-sidebar-state-persist ul.top-level > li > a[aria-current='page'] {
 	font-weight: 600 !important;
 }
-sl-sidebar-state-persist ul.top-level > li > a[aria-current='false'] {
+sl-sidebar-state-persist ul.top-level > li > a:not([aria-current='page']) {
 	font-weight: 400 !important;
 	color: var(--sl-color-gray-2) !important;
 }
